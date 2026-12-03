@@ -1,0 +1,27 @@
+wt-lab8-8razor-postgresql-ostashevskaya/
+├── Data/
+│   └── AppDbContext.cs
+├── Infrastructure/
+│   └── InvariantDecimalModelBinder.cs
+├── Migrations/
+│   ├── 20261202192427_InitialCreate.cs
+│   ├── 20261202192453_AddProductDescription.cs
+│   └── AppDbContextModelSnapshot.cs
+├── Models/
+│   └── Product.cs
+├── Pages/
+│   ├── Index.cshtml(.cs)
+│   ├── Products/
+│   │   ├── Index.cshtml(.cs)
+│   │   ├── Create.cshtml(.cs)
+│   │   ├── Details.cshtml(.cs)
+│   │   ├── Edit.cshtml(.cs)
+│   │   └── Delete.cshtml(.cs)
+│   └── Shared/
+├── wwwroot/
+├── appsettings.Development.json
+├── appsettings.json
+├── Dockerfile
+├── Program.cs
+├── render.yaml
+└── wt-lab8-8razor-postgresql-ostashevskaya.csproj

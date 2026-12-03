@@ -19,3 +19,8 @@ Thumbs.db
 
 ## Local secrets
 appsettings.Development.json
+
+## Generated report helpers
+docs/tmp/
+docs/tools/__pycache__/
+__pycache__/
