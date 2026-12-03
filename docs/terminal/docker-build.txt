@@ -1,0 +1,53 @@
+DEPRECATED: The legacy builder is deprecated and will be removed in a future release.
+            Install the buildx component to build images with BuildKit:
+            https://docs.docker.com/go/buildx/
+
+Sending build context to Docker daemon  10.81MB
+Step 1/13 : FROM mcr.microsoft.com/dotnet/sdk:8.0 AS build
+ ---> 1b955f179b02
+Step 2/13 : WORKDIR /src
+ ---> Using cache
+ ---> 0e98c237f26d
+Step 3/13 : COPY ["wt-lab8-8razor-postgresql-ostashevskaya.csproj", "./"]
+ ---> 18707133721c
+Step 4/13 : RUN dotnet restore "wt-lab8-8razor-postgresql-ostashevskaya.csproj"
+ ---> Running in a48051ac13f5
+  Determining projects to restore...
+  Restored /src/wt-lab8-8razor-postgresql-ostashevskaya.csproj (in 5.27 sec).
+ ---> Removed intermediate container a48051ac13f5
+ ---> e06c9f34ba58
+Step 5/13 : COPY . .
+ ---> ec19aeeb6e91
+Step 6/13 : RUN dotnet publish "wt-lab8-8razor-postgresql-ostashevskaya.csproj"     -c Release     -o /app/publish     /p:UseAppHost=false
+ ---> Running in c0c09b6ac63f
+  Determining projects to restore...
+  All projects are up-to-date for restore.
+  wt-lab8-8razor-postgresql-ostashevskaya -> /src/bin/Release/net8.0/wt-lab8-8razor-postgresql-ostashevskaya.dll
+  wt-lab8-8razor-postgresql-ostashevskaya -> /app/publish/
+ ---> Removed intermediate container c0c09b6ac63f
+ ---> 0b5050569e6e
+Step 7/13 : FROM mcr.microsoft.com/dotnet/aspnet:8.0 AS final
+ ---> dccacae9e0e1
+Step 8/13 : WORKDIR /app
+ ---> Using cache
+ ---> b4704157e0cc
+Step 9/13 : COPY --from=build /app/publish .
+ ---> f224e9359df4
+Step 10/13 : ENV ASPNETCORE_ENVIRONMENT=Production
+ ---> Running in 4ba3f9c93fac
+ ---> Removed intermediate container 4ba3f9c93fac
+ ---> 97fe4ed20ac7
+Step 11/13 : ENV ASPNETCORE_URLS=http://0.0.0.0:10000
+ ---> Running in 29c5dea1d1b4
+ ---> Removed intermediate container 29c5dea1d1b4
+ ---> 10f32faf6026
+Step 12/13 : EXPOSE 10000
+ ---> Running in 154505351f96
+ ---> Removed intermediate container 154505351f96
+ ---> 2b2778bcd47d
+Step 13/13 : ENTRYPOINT ["dotnet", "wt-lab8-8razor-postgresql-ostashevskaya.dll"]
+ ---> Running in d601195f98cb
+ ---> Removed intermediate container d601195f98cb
+ ---> e6d69613cea3
+Successfully built e6d69613cea3
+Successfully tagged wt-lab8-8razor-postgresql:latest

@@ -1,0 +1,21 @@
+## Build results
+bin/
+obj/
+publish/
+*.user
+
+## IDE
+.vs/
+.vscode/
+.idea/
+*.suo
+
+## OS
+.DS_Store
+Thumbs.db
+
+## Logs
+*.log
+
+## Local secrets
+appsettings.Development.json

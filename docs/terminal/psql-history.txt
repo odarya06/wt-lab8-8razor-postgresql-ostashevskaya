@@ -1,0 +1,6 @@
+             MigrationId              | ProductVersion 
+--------------------------------------+----------------
+ 20261202192427_InitialCreate         | 8.0.11
+ 20261202192453_AddProductDescription | 8.0.11
+(2 rows)
+

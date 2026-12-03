@@ -1,0 +1,7 @@
+                 List of relations
+ Schema |         Name          | Type  |  Owner   
+--------+-----------------------+-------+----------
+ public | Products              | table | postgres
+ public | __EFMigrationsHistory | table | postgres
+(2 rows)
+

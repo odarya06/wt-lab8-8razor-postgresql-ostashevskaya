@@ -1,0 +1,5 @@
+{
+  "ConnectionStrings": {
+    "DefaultConnection": "Host=localhost;Port=5432;Database=wt_lab8;Username=postgres;Password=your_password"
+  }
+}

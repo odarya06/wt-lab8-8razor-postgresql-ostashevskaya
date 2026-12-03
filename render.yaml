@@ -1,0 +1,20 @@
+services:
+  - type: web
+    name: wt-lab8-8razor-postgresql-ostashevskaya
+    runtime: docker
+    plan: free
+    branch: main
+    dockerfilePath: ./Dockerfile
+    envVars:
+      - key: ASPNETCORE_ENVIRONMENT
+        value: Production
+      - key: DATABASE_URL
+        fromDatabase:
+          name: wt-lab8-postgres
+          property: connectionString
+
+databases:
+  - name: wt-lab8-postgres
+    plan: free
+    databaseName: wt_lab8
+    user: wt_lab8_user

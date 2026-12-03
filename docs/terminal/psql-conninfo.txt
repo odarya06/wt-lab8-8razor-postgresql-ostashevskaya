@@ -1,0 +1,1 @@
+You are connected to database "wt_lab8" as user "postgres" via socket in "/var/run/postgresql" at port "5432".

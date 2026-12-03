@@ -1,0 +1,6 @@
+Build started...
+Build succeeded.
+info: Microsoft.EntityFrameworkCore.Migrations[20402]
+      Applying migration '20261202192453_AddProductDescription'.
+Applying migration '20261202192453_AddProductDescription'.
+Done.
